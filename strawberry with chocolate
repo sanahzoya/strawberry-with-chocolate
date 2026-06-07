@@ -1,0 +1,12 @@
+def shutdown(user_input):
+    # Standardize input to lowercase to handle "Yes", "yes", etc.
+    choice = user_input.lower()
+
+    if choice == "yes":
+        print("Shutting down")
+    elif choice == "no":
+        print("Abort shut down")
+    else:
+        print("Sorry")
+        # Example of how to call the function:
+        user_entry = input("Do you want to shut down? ")
